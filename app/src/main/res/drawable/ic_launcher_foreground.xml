@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Корпус калькулятора -->
+    <path
+        android:fillColor="#FFFDFDFF"
+        android:pathData="M46,27h16a8,8 0 0 1 8,8v38a8,8 0 0 1 -8,8h-16a8,8 0 0 1 -8,-8v-38a8,8 0 0 1 8,-8z" />
+    <!-- Экран -->
+    <path
+        android:fillColor="#FF3A3FC4"
+        android:pathData="M47,34h14a3,3 0 0 1 3,3v3a3,3 0 0 1 -3,3h-14a3,3 0 0 1 -3,-3v-3a3,3 0 0 1 3,-3z" />
+    <!-- Клавиши -->
+    <path
+        android:fillColor="#FF7C6CFF"
+        android:pathData="M44,48h8v8h-8z" />
+    <path
+        android:fillColor="#FF5B8CFF"
+        android:pathData="M56,48h8v8h-8z" />
+    <path
+        android:fillColor="#FF5B8CFF"
+        android:pathData="M44,59h8v8h-8z" />
+    <path
+        android:fillColor="#FF7C6CFF"
+        android:pathData="M56,59h8v8h-8z" />
+    <!-- Кнопка «равно» -->
+    <path
+        android:fillColor="#FF2F6FEF"
+        android:pathData="M47,70h14a3,3 0 0 1 3,3a3,3 0 0 1 -3,3h-14a3,3 0 0 1 -3,-3a3,3 0 0 1 3,-3z" />
+</vector>

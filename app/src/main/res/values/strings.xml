@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Калькулятор</string>
+
+    <string name="status_ready">Готово</string>
+    <string name="status_expression">Выражение</string>
+    <string name="status_result">Результат</string>
+    <string name="status_error">Ошибка</string>
+    <string name="expression_hint">Введите выражение</string>
+
+    <string name="action_history">История вычислений</string>
+    <string name="action_toggle_theme">Переключить тему</string>
+    <string name="action_backspace">Удалить последний символ</string>
+    <string name="action_clear_history">Очистить</string>
+    <string name="action_close">Закрыть</string>
+
+    <string name="key_clear">Очистить всё</string>
+    <string name="key_parenthesis">Скобки</string>
+    <string name="key_percent">Процент</string>
+    <string name="key_divide">Разделить</string>
+    <string name="key_multiply">Умножить</string>
+    <string name="key_minus">Минус</string>
+    <string name="key_plus">Плюс</string>
+    <string name="key_equals">Равно</string>
+    <string name="key_toggle_sign">Сменить знак</string>
+    <string name="key_decimal">Десятичная запятая</string>
+    <string name="key_digit">Цифра %1$d</string>
+
+    <string name="history_title">История</string>
+    <string name="history_subtitle_empty">Пока пусто</string>
+    <string name="history_subtitle_filled">Последние вычисления</string>
+    <string name="history_empty_title">Здесь появится история</string>
+    <string name="history_empty_description">Выполните первое вычисление — и оно сохранится в этом списке.</string>
+    <string name="history_count">Записей: %1$d</string>
+</resources>

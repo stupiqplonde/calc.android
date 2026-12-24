@@ -6,7 +6,7 @@
 
 | Светлая тема | Тёмная тема | История | Ландшафт |
 | --- | --- | --- | --- |
-| ![Светлая тема](docs/screenshots/01_light.png) | ![Тёмная тема](docs/screenshots/02_dark.png) | ![История](docs/screenshots/03_history.png) | ![Ландшафт](docs/screenshots/04_landscape.png) |
+| ![Светлая тема](docs/screenshots/01_light.jpg) | ![Тёмная тема](docs/screenshots/02_dark.jpg) | ![История](docs/screenshots/03_history.jpg) | 
 
 ## Возможности
 
